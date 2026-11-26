@@ -1,9 +1,28 @@
+
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "client": {
+      "root": "Public Infrastructure Complaint & Repair Management/client",
+      "framework": "vite"
+    },
+    "server": {
+      "root": "Public Infrastructure Complaint & Repair Management/server",
+      "framework": "express"
+    }
+  },
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
-      "destination": "/index.html"
+      "source": "/api/(.*)",
+      "destination": {
+        "service": "server"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "client"
+      }
     }
   ]
 }
