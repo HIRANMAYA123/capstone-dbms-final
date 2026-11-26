@@ -3,11 +3,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "client": {
-      "root": "Public Infrastructure Complaint & Repair Management/client",
+      "root": "CivicFix/client",
       "framework": "vite"
     },
     "server": {
-      "root": "Public Infrastructure Complaint & Repair Management/server",
+      "root": "CivicFix/server",
       "framework": "express"
     }
   },
